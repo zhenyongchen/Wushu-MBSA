@@ -1,0 +1,18 @@
+status: exploratory_same_12_people_after_prior_outer_results
+cohort: all_filename_matched_1815
+feature_bank: data_processed/umons_feature_bank_v2.parquet
+corruption_bank: data_processed/v2_corruption_bank.parquet
+aggregation: median_within_gesture_equal_gesture_slots
+feature_types: named_anatomically_comparable_kinematics
+methods: [kinect, qualisys, equal_fusion, concatenation, fixed_quality_fusion, learned_feature_reliability]
+ridge_alphas: [0.1, 1.0, 10.0, 100.0, 1000.0]
+inner_split: leave_one_outer_training_practitioner_out
+outer_split: leave_one_practitioner_out
+reliability_fit: synthetic_damage_only_no_expertise_labels
+reliability_training_max_clips_per_subject_gesture: 3
+reliability_ridge: 10.0
+seed: 42
+primary_metric: practitioner_MAE
+warning: >-
+  Prior outer results on the same 12 people have been inspected. Comparisons
+  are exploratory even though each new fit obeys nested subject isolation.

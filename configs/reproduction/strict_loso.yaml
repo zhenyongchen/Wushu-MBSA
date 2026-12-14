@@ -1,0 +1,13 @@
+cohort: bafa1376_inferred
+unit: practitioner
+outer_split: leave_one_practitioner_out
+inner_split: leave_one_development_practitioner_out
+primary_aggregation: mean_over_recordings
+secondary_aggregation: gesture_balanced_mean
+sample_points: 32
+reference_modes: [training_highest, training_medoid]
+model_settings: supplementary_table_s1
+ensemble_weight_equations: Pang_2025_equations_6_to_8
+ensemble_weight_data: inner_practitioner_predictions_only
+stochastic_seed: 2025
+classification: exploratory_after_prior_V1_V2_outer_score_inspection

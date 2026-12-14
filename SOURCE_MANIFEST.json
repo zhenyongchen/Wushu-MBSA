@@ -1,0 +1,442 @@
+[
+  {
+    "path": "audit_umons.py",
+    "sha256": "c1bd1a563280c2c6112b1e6bc7efbcf7177273834cb881353b6db431319beb7a"
+  },
+  {
+    "path": "baselines/__init__.py",
+    "sha256": "f9913d21dc628f5964c963d5b2358caec5cd6007df689f5f248714b5d158af17"
+  },
+  {
+    "path": "baselines/core.py",
+    "sha256": "d4bafe591618557203c628cd331149adb804cdbe60c38d4fa67e0ee8af6290db"
+  },
+  {
+    "path": "baselines/embedding.py",
+    "sha256": "aaeb1575bc6efe0dc1d1a5b4fc6e7700431caeba6801bac777e46da7a8664c15"
+  },
+  {
+    "path": "baselines/metrics.py",
+    "sha256": "7788cf65c707714e377dc22598ff424f00cf673201e89765fd7e076d4a2f8e8f"
+  },
+  {
+    "path": "baselines/mirfe.py",
+    "sha256": "395b16749f39ee00e9adad061bd24a69d943a3cecfb7b07621c1d104c0915eca"
+  },
+  {
+    "path": "baselines/motionagformer.py",
+    "sha256": "aadfca908b78e2163561c20bd5356e52bec633cc2fcfc8bd465a607baab4caf2"
+  },
+  {
+    "path": "baselines/protocol.py",
+    "sha256": "b481f1d746f81c419eb25f08f16e213c46f35c0b0b8fbb6b93b7605e06c44d88"
+  },
+  {
+    "path": "baselines/repetition.py",
+    "sha256": "d0db86fe2874aa5d159d1979aaaf6fe44d957515aa86f83ed3f8e8553c6e6ddc"
+  },
+  {
+    "path": "configs/reproduction/strict_loso.yaml",
+    "sha256": "617c7a4daee685448c843201497b7d0f259f89802ccdfac70e9a2b08bed18f70"
+  },
+  {
+    "path": "configs/v2_feature_fusion.yaml",
+    "sha256": "235a2206824710408ce7cf4b8b60d682194b01c81eff22f067d09f5ed2bc66ca"
+  },
+  {
+    "path": "download_c3d_parallel.py",
+    "sha256": "460a642cf5bdcdce5384ffc675ae4f3e23d253147e1c1189fbf34dcf3251d3f6"
+  },
+  {
+    "path": "download_umons.py",
+    "sha256": "b955ead0d60749c812c2d99f3d8e7efa3a9e8ca31e39f7c234e6c33bf8e3beab"
+  },
+  {
+    "path": "environment-pytorch.lock.txt",
+    "sha256": "3f659cb96da4002b10137b43d21a79f48972db5ac32fbc676559a6c239047177"
+  },
+  {
+    "path": "mbsa/build_common_cohort_table.py",
+    "sha256": "c292b09ad3d4e114294f07828cb13ac74fcf50526a294f61e99ade46ea3a07ed"
+  },
+  {
+    "path": "mbsa/build_corrupted_features.py",
+    "sha256": "29ff61ef3b470a1278122516c544a8d12f87ae2806bdd28dda18c24fbb9d020f"
+  },
+  {
+    "path": "mbsa/build_initial_tables.py",
+    "sha256": "f4c8acb8b38e4fd326fda984cad631988e5d23b65fc57119ac0e9d2c6829e258"
+  },
+  {
+    "path": "mbsa/build_manifest.py",
+    "sha256": "2aa725a535bcb72edcc827882408f7ac0c7f1c67e536402a3e03788981bcc04e"
+  },
+  {
+    "path": "mbsa/build_partial_statistics.py",
+    "sha256": "b22f3eb719de4e669e185f64359597cd91694971323505674dcb5f8f98c7a111"
+  },
+  {
+    "path": "mbsa/build_robustness_outputs.py",
+    "sha256": "f3ef8176ed3ada5bd6024e27b431b1789ea61923d9a5a83e28d52a6ad98946da"
+  },
+  {
+    "path": "mbsa/build_verified_figures.py",
+    "sha256": "6dda0687d9d1e853db20463907090529cf713e5bc8790f95a773426f97045983"
+  },
+  {
+    "path": "mbsa/evaluate_robustness.py",
+    "sha256": "279463bd9862569af1ff4bc9bed6cdc22a61ff9fa6fd486f21be3c1b0db5b6b5"
+  },
+  {
+    "path": "mbsa/finalize_matched_comparison.py",
+    "sha256": "ff0d0ad6d6cee275bb7446d8eb0421f1f0c74299ce3fd23962f760d5b9ecafb2"
+  },
+  {
+    "path": "mbsa/MODEL_AND_PROTOCOL.md",
+    "sha256": "7891e5db79954982be1193071f2267de50d673a2cfbc577ec6c6a41379137243"
+  },
+  {
+    "path": "mbsa/package_pang_results.py",
+    "sha256": "83cf2c07d3bcd1cbf01c712ad015221719aac0984434d119586e41280de4a19b"
+  },
+  {
+    "path": "mbsa/REFERENCES.md",
+    "sha256": "b8df5010dcd567f15b96abbcebb412c9c4ca4918b474326e1a35dce8a062b267"
+  },
+  {
+    "path": "mbsa/run_matched_classical_adaptations.py",
+    "sha256": "61014a85790049cf6f72a6ebab4e098adfdbc88bf3a84edae6a86ccc2321e0bf"
+  },
+  {
+    "path": "mbsa/run_matched_core.py",
+    "sha256": "57f324d5190c46a00ab2eecc9980d50c75999e507e037a48ee2900123a5906de"
+  },
+  {
+    "path": "mbsa/run_v2_ablation.py",
+    "sha256": "12ee1744635219a7976cb93a54119224393a21359238eecbdcf94b68675dc494"
+  },
+  {
+    "path": "mbsa/SCIENTIFIC_DECISION.md",
+    "sha256": "4faa321d5812e10a8a6c3b179b7f5fc061c14ac49399a17fa9c0b21c2c282011"
+  },
+  {
+    "path": "mbsa/ui_prmd/anatomy.py",
+    "sha256": "807f2d0113137fc06a21216def4e2ae33b104b3fc91cabf357ab214916b2dba4"
+  },
+  {
+    "path": "mbsa/ui_prmd/build_data.py",
+    "sha256": "8fabfca03d772eb1f83ff8bacaca7c1d1625968ed5ee1a72bdf61c16f465ba00"
+  },
+  {
+    "path": "mbsa/ui_prmd/finalize.py",
+    "sha256": "ae601701ef5947f0016c9c7a191882cab03d9bcb7756c588281ab7d8b2d26d93"
+  },
+  {
+    "path": "mbsa/ui_prmd/publish_tables.py",
+    "sha256": "d144488fc82ff28f161581b03b3770313a8ecf8aa50026ba57e1db1806e179b9"
+  },
+  {
+    "path": "mbsa/ui_prmd/render_importance.py",
+    "sha256": "c54e9c29d802db68734f2f8d0ee029098fde8da36041045a5a4df32331cbf8a4"
+  },
+  {
+    "path": "mbsa/ui_prmd/run_benchmark.py",
+    "sha256": "70749fec7849ada536f02e76751529e77b2db7566e09be10f02c8c3f541575bf"
+  },
+  {
+    "path": "mbsa/ui_prmd/run_mirfe_adaptation.py",
+    "sha256": "28c5e7d73832f416c2554ff2e62e91ad6e8de1a0fb4a40d7c95914e4cac4855d"
+  },
+  {
+    "path": "mbsa/ui_prmd/run_pang_adaptation.py",
+    "sha256": "5acd5c48cb29c991c568f89894d9f8a42d2d79a3c22c2b729a6b2251e0eb4827"
+  },
+  {
+    "path": "mbsa/ui_prmd/save_pang_models.py",
+    "sha256": "84bf22b0207012d8a511f562122b8c07f0a2d207bfce5ab1fe9d9d3dcae17ca1"
+  },
+  {
+    "path": "mbsa/ui_prmd/test_ui_prmd.py",
+    "sha256": "6200551ef5c5f5a733f4385759a3319a4603b08673973a0c91d64447b9541038"
+  },
+  {
+    "path": "mbsa/ui_prmd/verify.py",
+    "sha256": "b55d643a7290c66ec77b61ab190ef6ad132ca8a91b3eb9b85bbaa2712f69a067"
+  },
+  {
+    "path": "mbsa/verify_v2.py",
+    "sha256": "05c003ec0d3b859ba89417a49fe11489d4cd775cc5f9f8ef9697f8b20cc079a4"
+  },
+  {
+    "path": "README.md",
+    "sha256": "10d8e30147675fff75cf7c25b510677e4a2626d9efe3037bb81f98f5f70edab0"
+  },
+  {
+    "path": "requirements-v2.txt",
+    "sha256": "97bc7247d6bcbbad2c364c4b15573508dfc0d95fc22025706e694b36d3b8b37a"
+  },
+  {
+    "path": "scripts/build_v2_baseline_code_bundle.py",
+    "sha256": "cb895c12a9a6df288753e21b1e849442d57c9a85db1417792c029b26a58fae09"
+  },
+  {
+    "path": "scripts/download_ui_prmd.py",
+    "sha256": "e56fa7e73e05e013503ce824c929aaf94e44c5ca6c3259a6e1e427c09b8b687a"
+  },
+  {
+    "path": "scripts/export_mbsa_v2_latest.py",
+    "sha256": "5413f2dd693e8f6d62f10d19ebaec44fb401eb8b5378b6ee6f64223648f922ed"
+  },
+  {
+    "path": "scripts/reproduce.py",
+    "sha256": "b8312f8b20996cbaef322047f6bd8f94c32795d6da4d72e75ff4ac49ff64cc7d"
+  },
+  {
+    "path": "scripts/verify_dataset_archives.py",
+    "sha256": "d93ff50a863ee6004ca0d7a5c6b9011abce3ac8a0f3eb9db773872c57c4d89c3"
+  },
+  {
+    "path": "src/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/data/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/data/align.py",
+    "sha256": "992c4beb079d2f97111c14ecd64e6c1d792ea692786753b37b246a59f17e9af9"
+  },
+  {
+    "path": "src/data/anatomy.py",
+    "sha256": "48ec6f134e0e8c9934d1d72627d48997a99dc32f58505beb4639715fa7f977af"
+  },
+  {
+    "path": "src/data/audit_anatomy.py",
+    "sha256": "3304227dbcd867c25809abf6060764d391e8a565471ad17a211c33e4f59ba959"
+  },
+  {
+    "path": "src/data/audit_c3d.py",
+    "sha256": "a7d6b55aa9a3eb05a9bb42e7032f219571602fc631f3ffcfc6487bf76955697f"
+  },
+  {
+    "path": "src/data/audit_pairs.py",
+    "sha256": "9176854593b896ca74ab0203f282eac9d2ef8241be627978502edab9442a21c0"
+  },
+  {
+    "path": "src/data/bags.py",
+    "sha256": "4c35befd1c79d90c208e6bee575b859e206c5f21c3a7d87fedb18a6cfb1f9074"
+  },
+  {
+    "path": "src/data/c3d.py",
+    "sha256": "ee0122e4b82f9362cf435ea95d4e0d950f9eba69692622ca81867d9759152a44"
+  },
+  {
+    "path": "src/data/c3d_audit_phase3.py",
+    "sha256": "cd1af88666c3bb82989a00397723f4301f2cedc1b72c571089ac5923fb622ac9"
+  },
+  {
+    "path": "src/data/corruptions.py",
+    "sha256": "1eda55a3e2996e5ffd12266a26c2939e1611ae27516f8bc148e52b4308d7c682"
+  },
+  {
+    "path": "src/data/manifest.py",
+    "sha256": "8121b0636e016716d39a18ec79a5975d4d9bbd142174b549f058586218507096"
+  },
+  {
+    "path": "src/data/marker_mapping.py",
+    "sha256": "4024633060c9258d424ea830e6d7f698eef5ac39e860517a53472c8c698a4573"
+  },
+  {
+    "path": "src/data/pair_verification.py",
+    "sha256": "7387dd8133c20f17773578954411fb26b5f42182abe143762050fb772a8abb39"
+  },
+  {
+    "path": "src/data/pairing.py",
+    "sha256": "09f6adc749b820674da2a7850e4f050e008e03d1580236d643f889e9cc7c70e2"
+  },
+  {
+    "path": "src/data/plot_alignment.py",
+    "sha256": "60127b47718d918c4a90211c2ca1f479b77c61ff073b033340b80e3ea77ecc2d"
+  },
+  {
+    "path": "src/data/plot_sync_examples.py",
+    "sha256": "e4ccf8ddb5d343f31846defb6317e93b7d9e334544a7b35df64ea99d4c10ff7e"
+  },
+  {
+    "path": "src/data/splits.py",
+    "sha256": "c67dd22236d7f84d58ee3b8ea3e1b565527c470e89992db2041e838f4e0a9ad7"
+  },
+  {
+    "path": "src/data/umons.py",
+    "sha256": "6382260cc8de6448fd8c25b054819894075298af94318da5005ea8ec8b18f723"
+  },
+  {
+    "path": "src/features/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/features/biomechanics.py",
+    "sha256": "c18efc8afcc05137781ab88ee4dc8f8c8629b615fd1a3d2d748b8b6b9b7c21e8"
+  },
+  {
+    "path": "src/features/build_bank.py",
+    "sha256": "e054d127d2f271defedfb2cdc59545ccf57767c0890137d5422d46fdc7100e8d"
+  },
+  {
+    "path": "src/reliability/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/reliability/corruption_bank.py",
+    "sha256": "71582d154388404c1ed48657aef05f63e90d632d07b119346720c2acf7824e29"
+  },
+  {
+    "path": "src/reliability/evaluate_gate.py",
+    "sha256": "0ba4b7f82977859d3a452a27353ca94ccb2415c2252a25c50470cd672220ad51"
+  },
+  {
+    "path": "src/reliability/feature_gate.py",
+    "sha256": "26ba8c814c4251c7b796c77471f913729f95fe9e307fd84421933a83b39abf2c"
+  },
+  {
+    "path": "src/reproduction/__init__.py",
+    "sha256": "0ed7ee1bc29feb6386d8ffb7741622214186d277607e98ce0007536b7a80b583"
+  },
+  {
+    "path": "src/reproduction/build_features.py",
+    "sha256": "47bd7eb4f24766677c6e9a8c81fe8c0bb9a3eef994ad3bf62b1c80370fcc2bf2"
+  },
+  {
+    "path": "src/reproduction/compare_v2.py",
+    "sha256": "249b97b5f7cbc9e96935c7507e34f889a85ff7cb54cf2320c284a324e1fc41f8"
+  },
+  {
+    "path": "src/reproduction/evaluate_explanations.py",
+    "sha256": "e598bd2f7b9d980a8fdbc6896d71920a93b153684bc124dbf68bb36dfedfb2d0"
+  },
+  {
+    "path": "src/reproduction/figures.py",
+    "sha256": "a2faf05729baee5d9f0bf804463f24a2c2f44d1b434f82306835eb0a49a2f85e"
+  },
+  {
+    "path": "src/reproduction/finalize_reproduction.py",
+    "sha256": "88596c6bbf271de4b1abbbd9a954e4f0b44c51c8097f3f9feadfa403120dcf13"
+  },
+  {
+    "path": "src/reproduction/gesture_balance.py",
+    "sha256": "06f002177eae52f5014e6966e7f479b7361fc6af88a5bc212e617238eb292f63"
+  },
+  {
+    "path": "src/reproduction/historical_adaptive.py",
+    "sha256": "b4e987f3aec1f24bd7f0593e0ba9c2a33295af81c0cab194677dc865392d3e74"
+  },
+  {
+    "path": "src/reproduction/identity_diagnostic.py",
+    "sha256": "24a69caee6f88dd033901e4437e3fb2a16eae9fd9655236b2df97134c09e56f3"
+  },
+  {
+    "path": "src/reproduction/metrics.py",
+    "sha256": "3bc149bd6cb573ad349629f526d2550177ca176e255b06d148a90d42c56929cd"
+  },
+  {
+    "path": "src/reproduction/model_selection_diagnostic.py",
+    "sha256": "09f95238d3c51e04cd55b1ffcf64b391672d3e0468944f4b5eefb3390a4d5238"
+  },
+  {
+    "path": "src/reproduction/pang2025_alignment.py",
+    "sha256": "2c3c8010e344ba44718ff0b65169966ab36d6ceaeec6ad5cb28ac13e0b4894e4"
+  },
+  {
+    "path": "src/reproduction/pang2025_ensemble.py",
+    "sha256": "589fc8edd3aefbe242c5eeddade22b2376b0d3f8dfda47be2d70438a037cd910"
+  },
+  {
+    "path": "src/reproduction/pang2025_features.py",
+    "sha256": "9efaf83846f813d6aaa24ef417b48be615da84a112ab16d6bb64bec1e7dae069"
+  },
+  {
+    "path": "src/reproduction/pang2025_models.py",
+    "sha256": "2c3d628f82eac000584200dcb7013b2f236fcaf2812fbfcdc77f29fd727544d5"
+  },
+  {
+    "path": "src/reproduction/reconstruct_cohort.py",
+    "sha256": "5e0684dfcf725f0e0d9aff28addbe07b1f9ceeda5ac64e3968940ffa2a9024b9"
+  },
+  {
+    "path": "src/reproduction/run_dtw_loso.py",
+    "sha256": "d8837e3dbc0b7fe5556253c964b088c513ea2d122a9fe57fef58d11bda68987b"
+  },
+  {
+    "path": "src/reproduction/run_dtw_models_loso.py",
+    "sha256": "b47a5a3dc1862dcec79e11f930e9b465652a01ba616669920cda72aedbbb4988"
+  },
+  {
+    "path": "src/reproduction/run_protocol_diagnostics.py",
+    "sha256": "358ae1daa3b1fe5120b48933c01d0cbe4976c406e559015bc1be723b7cb877e5"
+  },
+  {
+    "path": "src/reproduction/run_recording_group_loso.py",
+    "sha256": "f19d10b97c3cc37d30068a66824500a55b0233283c3b02e14c5bc7aebb95a3bf"
+  },
+  {
+    "path": "src/reproduction/run_sample_dtw_lasso.py",
+    "sha256": "72425b162b6304d2396bee46fae37ca249c2df0fe6b2defe6b734fbb733b543e"
+  },
+  {
+    "path": "src/reproduction/run_sample_loo.py",
+    "sha256": "b6a79c477f6c9b7d021776525d13a433b3c4e9befd1cb6adaac0fa162e65851a"
+  },
+  {
+    "path": "src/reproduction/run_sample_loo_all.py",
+    "sha256": "7bea16133a4ae790a24e76077d7c756b6001da6f27313a70eeeeaac5f7893c47"
+  },
+  {
+    "path": "src/reproduction/run_subject_loso.py",
+    "sha256": "4b71da544ab0ab8d6df41a63134c15bc36663319ffce8ce573de18d15c5e8f10"
+  },
+  {
+    "path": "src/reproduction/run_training_ensemble.py",
+    "sha256": "623344f971118c0482ab93fd604a547b132a20c783c3771ef58229073436659d"
+  },
+  {
+    "path": "src/reproduction/run_training_ensemble_dtw.py",
+    "sha256": "2dfc1075dc6189d4a1ef3f2976839c9382aa5f4d26230f4711196d4e77722749"
+  },
+  {
+    "path": "src/reproduction/sampling_sensitivity.py",
+    "sha256": "6bd1013597c7ac51ee1fea4b087e301cbdb8b0726e83b5f29ccd6c142519af21"
+  },
+  {
+    "path": "src/reproduction/seed_sensitivity.py",
+    "sha256": "b3d339bf37ca90d94091fc4e5f8f2476ef615a4cc2bf573768565c3e0ece2801"
+  },
+  {
+    "path": "src/reproduction/summarize_sample_loo.py",
+    "sha256": "6022919d72d44c7bedf4db8e00e9420f00fe1c94c5d7ce485c9ecc5de6598593"
+  },
+  {
+    "path": "src/reproduction/verify_final_outputs.py",
+    "sha256": "fc279e5496d2bffd5ecc1a0c60f683fa5d5b44c74bbe356e35efbeed225ccf05"
+  },
+  {
+    "path": "src/train_v2_ablation.py",
+    "sha256": "2f8414bd110ca4bd734253ff2cc844b056cea479159345c434423d3515fb318b"
+  },
+  {
+    "path": "src/train_v2_fusion.py",
+    "sha256": "2e054fe3d741b3c9a8bc69abcf5b4de6958c8f3084034047e7763670935da0af"
+  },
+  {
+    "path": "tests/test_biomechanics.py",
+    "sha256": "3ecac25e7ca463742bc795219e8ba7675f370af4d436872027dbf15997636965"
+  },
+  {
+    "path": "tests/test_cohort_reconstruction.py",
+    "sha256": "2ec178033918bc43b2f6aac962a43e00c2f28884174108bfdafd232286a6d236"
+  },
+  {
+    "path": "tests/test_reproduce_workflow.py",
+    "sha256": "67f0efa630b10e41cfdafd745ad07d9395db3ad7d653ff04df0db4a1877eca81"
+  }
+]
